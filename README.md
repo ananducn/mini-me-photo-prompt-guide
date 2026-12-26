@@ -40,31 +40,6 @@ Use my original upload as the reference again. Restore the real adult’s facial
 Match the minis to the lighting and perspective of the uploaded photo. Add a soft contact shadow directly beneath each mini where it rests on my shoulder, the cup rim, or the desk. Keep their positions and activities the same.
 ```
 
-## 4. Turn the still into a reel
-
-Save the **4:5 image** and place it on a **9:16 canvas** in your video editor. Start with the full image visible so viewers can search for all three minis. Then use close-up crops for the reveals.
-
-1. Open with **“Can you spot who’s asleep?”** and give viewers about three seconds to look.
-2. Zoom in on the sleeping mini beside the laptop. Then show the mini coding on your shoulder and the mini sipping on the cup rim.
-3. Show a second photo made with the same prompt, if you have one. Close with **“Comment PROMPT and I’ll DM it to you.”**
-
-The prompt creates the still image. The countdown, close-up crops, focus brackets, and audio were added in the reel edit.
-
-### Copy-paste caption from the reel
-
-```text
-ഒരാൾ കോഡ് എഴുതുന്നു. ഒരാൾ കാപ്പി കുടിക്കുന്നു. മൂന്നാമൻ എവിടെ? 👀
-
-ഒറ്റ ഫോട്ടോയിൽ എന്റെ മൂന്ന് മൂഡും ഉണ്ട് 😂
-ഇന്ന് നിങ്ങൾ ഏത് ടീമിലാ? 💻 ☕ 😴
-
-സ്വന്തം ഫോട്ടോയിൽ ഇത് ട്രൈ ചെയ്യാൻ PROMPT എന്ന് കമന്റ് ചെയ്യൂ. ഞാൻ പ്രോംപ്റ്റ് DM ചെയ്യാം 🧡
-
-Photos by Jonas Leupe and Vitaly Gariev on Unsplash. Mini versions made with AI.
-
-#MiniMe #ChatGPTImages #DeveloperLife #MalayalamTech #CodeWithAnandu
-```
-
-If you use your own photo, update the photo credit before posting.
+---
 
 The original reel used photographs by [Jonas Leupe](https://unsplash.com/photos/man-using-a-laptop-wlrmQa7Hli8) and [Vitaly Gariev](https://unsplash.com/photos/young-woman-smiling-at-desk-with-laptop-and-coffee-x1YcazlZ7N8) on Unsplash.
